@@ -4,40 +4,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="اكتشف عالم الكبير أوي وأهل المزاريطة">
     <title>الكبير أوي | أهلاً بيك في المزاريطة</title>
 
-    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Changa:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Changa:wght@400;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="branding.css">
+
+    <script src="data.js" defer></script>
     <script src="main.js" defer></script>
 </head>
 
 <body>
 
     <header class="header">
-        <nav class="navbar">
+        <nav class="navbar container">
 
             <a href="#home" class="logo">
                 الكبير <span>أوي</span>
             </a>
 
             <ul class="nav-links" id="navLinks">
-                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#home">الرئيسية</a></li>
                 <li><a href="#about">الحكاية</a></li>
                 <li><a href="#characters">الشخصيات</a></li>
                 <li><a href="#episodes">الحلقات</a></li>
                 <li><a href="#merch">الدكان</a></li>
+                <li><a href="#explore">المزاريطة</a></li>
             </ul>
 
-            <a href="#explore" class="nav-button">
-                لفّة في المزاريطة
-                <span>↖</span>
+            <a href="#explore" class="nav-cta">
+                لفّة في المزاريطة ↖
             </a>
 
             <button class="menu-toggle"
@@ -55,19 +57,396 @@
 
     <main>
 
-        <section class="hero" id="home"></section>
+        <section class="hero" id="home">
 
-        <section id="about"></section>
+            <div class="hero-decoration"></div>
 
-        <section id="characters"></section>
+            <div class="container hero-layout">
 
-        <section id="episodes"></section>
+                <div class="hero-content">
 
-        <section id="explore"></section>
+                    <span class="eyebrow">
+                        أهلاً بيك في المزاريطة
+                    </span>
 
-        <section id="merch"></section>
+                    <h1>
+                        الكبير
+                        <span>أوي</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        في المزاريطة، كل يوم حكاية،
+                        وكل شخصية ليها عالمها الخاص.
+                        استعد لرحلة مليانة ضحك ومغامرات
+                        مع أشهر عمدة في مصر.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#characters" class="btn btn-dark">
+                            قابل أهل المزاريطة ↖
+                        </a>
+
+                        <a href="#about" class="btn btn-outline">
+                            اعرف الحكاية
+                        </a>
+                    </div>
+
+                    <div class="hero-meta">
+                        <span>من ٢٠١٠</span>
+                        <span>كوميديا</span>
+                        <span>٨ مواسم</span>
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="hero-circle"></div>
+
+                    <span class="hero-stamp">
+                        صنع في<br>المزاريطة
+                    </span>
+
+                    <img src="assets/characters/hero.png"
+                         alt="الكبير وجوني وحزلقوم"
+                         class="hero-image">
+
+                    <span class="hero-image-label">
+                        حكاية تلات إخوات
+                    </span>
+
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-indicator"
+               aria-label="انتقل إلى الحكاية">
+                ↓
+            </a>
+
+        </section>
+
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span>أهلاً بيك في المزاريطة ✦ الضحك عندنا أصول ✦ الكبير أوي ✦ حكايات ملهاش آخر ✦ </span>
+                <span>أهلاً بيك في المزاريطة ✦ الضحك عندنا أصول ✦ الكبير أوي ✦ حكايات ملهاش آخر ✦ </span>
+            </div>
+        </div>
+
+        <section class="about section-padding" id="about">
+
+            <div class="container about-layout">
+
+                <div class="about-image reveal">
+                    <img src="assets/backgrounds/show.jpg"
+                         alt="مشهد من مسلسل الكبير أوي"
+                         loading="lazy">
+
+                    <div class="image-stamp">من ٢٠١٠</div>
+                </div>
+
+                <div class="about-content reveal">
+
+                    <span class="eyebrow">٠١ — الحكاية</span>
+
+                    <h2>
+                        الحكاية بدأت
+                        <span>إزاي؟</span>
+                    </h2>
+
+                    <p>
+                        الكبير أوي مسلسل كوميدي مصري تدور
+                        أحداثه في قرية المزاريطة، حيث يعيش
+                        الكبير عمدة القرية، ويواجه مواقف
+                        كوميدية ومغامرات غير متوقعة مع
+                        إخوته جوني وحزلقوم وأهل القرية.
+                    </p>
+
+                    <p>
+                        على مدار ثمانية مواسم، أصبح عالم
+                        المزاريطة جزءاً من ذاكرة الجمهور
+                        المصري، بشخصياته المميزة ومواقفه
+                        الكوميدية التي لا تنتهي.
+                    </p>
+
+                    <div class="show-stats">
+
+                        <div>
+                            <strong>٨</strong>
+                            <span>مواسم</span>
+                        </div>
+
+                        <div>
+                            <strong>٢٠١٠</strong>
+                            <span>بداية العرض</span>
+                        </div>
+
+                        <div>
+                            <strong>كوميديا</strong>
+                            <span>التصنيف</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="characters section-padding"
+                 id="characters">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <div>
+                        <span class="eyebrow">
+                            ٠٢ — الشخصيات
+                        </span>
+
+                        <h2>أهل <span>المزاريطة</span></h2>
+                    </div>
+
+                    <p>
+                        كل واحد فيهم حكاية لوحده.
+                        اختار شخصيتك المفضلة واعرف عنها أكتر.
+                    </p>
+
+                </div>
+
+                <div class="character-grid"
+                     id="characterGrid"></div>
+
+            </div>
+
+        </section>
+
+        <section class="episodes section-padding"
+                 id="episodes">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <div>
+                        <span class="eyebrow">
+                            ٠٣ — المواسم والحلقات
+                        </span>
+
+                        <h2>حكايات <span>المزاريطة</span></h2>
+                    </div>
+
+                    <p>
+                        من أول حكاية لآخر مغامرة.
+                        اختار الموسم اللي بتحبه.
+                    </p>
+
+                </div>
+
+                <div class="season-tabs"
+                     id="seasonTabs"
+                     aria-label="اختيار الموسم"></div>
+
+                <div class="season-feature"
+                     id="seasonFeature"></div>
+
+                <div class="episode-grid"
+                     id="episodeGrid"></div>
+
+            </div>
+
+        </section>
+
+        <section class="explore section-padding"
+                 id="explore">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <div>
+                        <span class="eyebrow">
+                            ٠٤ — اكتشف المكان
+                        </span>
+
+                        <h2>لفّة في <span>المزاريطة</span></h2>
+                    </div>
+
+                    <p>
+                        دوس على الأماكن الموجودة في الخريطة
+                        واكتشف حكاية كل مكان.
+                    </p>
+
+                </div>
+
+                <div class="map-layout">
+
+                    <div class="map-wrapper">
+
+                        <img src="assets/backgrounds/map.svg"
+                             alt="خريطة توضيحية للمزاريطة"
+                             id="villageMap"
+                             usemap="#mazaritaMap"
+                             width="1000"
+                             height="600">
+
+                        <map name="mazaritaMap">
+
+                            <area shape="rect"
+                                  coords="650,60,930,260"
+                                  href="#locationInfo"
+                                  alt="دوار الكبير"
+                                  data-location="house">
+
+                            <area shape="rect"
+                                  coords="60,80,340,260"
+                                  href="#locationInfo"
+                                  alt="عيادة دكتور ربيع"
+                                  data-location="clinic">
+
+                            <area shape="rect"
+                                  coords="360,350,650,560"
+                                  href="#locationInfo"
+                                  alt="ساحة المزاريطة"
+                                  data-location="square">
+
+                        </map>
+
+                    </div>
+
+                    <div class="location-info"
+                         id="locationInfo"
+                         aria-live="polite">
+
+                        <span class="eyebrow">دليل المزاريطة</span>
+
+                        <h3 id="locationName">
+                            اختار مكان
+                        </h3>
+
+                        <p id="locationDescription">
+                            كل مكان في المزاريطة وراه حكاية.
+                            اختار مكان من الخريطة علشان تعرف أكتر.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="random-section">
+
+            <div class="container random-layout">
+
+                <div class="random-content">
+
+                    <span class="eyebrow">جرّب حظك</span>
+
+                    <h2>
+                        مين شخصيتك<br>
+                        في المزاريطة؟
+                    </h2>
+
+                    <p>
+                        سيبها للحظ واكتشف الشخصية
+                        اللي هتطلعلك النهارده.
+                    </p>
+
+                    <button class="btn btn-light"
+                            id="randomButton">
+                        جرّب حظك ↖
+                    </button>
+
+                </div>
+
+                <div class="random-result"
+                     id="randomResult"
+                     aria-live="polite">
+
+                    <span class="question-mark">؟</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="merch section-padding"
+                 id="merch">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <div>
+                        <span class="eyebrow">
+                            ٠٥ — الدكان
+                        </span>
+
+                        <h2>دكان <span>المزاريطة</span></h2>
+                    </div>
+
+                    <p>
+                        خد معاك حتة من عالم الكبير أوي.
+                        منتجات مستوحاة من المسلسل.
+                    </p>
+
+                </div>
+
+                <div class="merch-grid"
+                     id="merchGrid"></div>
+
+                <p class="merch-disclaimer">
+                    منتجات تخيلية لأغراض المشروع التعليمي.
+                </p>
+
+            </div>
+
+        </section>
 
     </main>
+
+    <footer class="footer">
+
+        <div class="container footer-layout">
+
+            <div>
+                <a href="#home" class="logo">
+                    الكبير <span>أوي</span>
+                </a>
+
+                <p>من المزاريطة، بكل حب.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#about">الحكاية</a>
+                <a href="#characters">الشخصيات</a>
+                <a href="#episodes">الحلقات</a>
+                <a href="#merch">الدكان</a>
+            </div>
+
+            <a href="#home" class="back-to-top"
+               aria-label="العودة للأعلى">
+                ↑
+            </a>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <p>
+                مشروع تعليمي غير رسمي مستوحى من مسلسل الكبير أوي.
+            </p>
+            <p>٢٠٢٦</p>
+        </div>
+
+    </footer>
+
+    <div class="toast" id="toast" role="status"></div>
 
 </body>
 </html>

@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="اكتشف شخصيات الكبير أوي">
+    <title>شخصيات المزاريطة | الكبير أوي</title>
+
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Changa:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="branding.css">
+    <link rel="stylesheet" href="character.css">
+
+    <script src="data.js" defer></script>
+    <script src="character.js" defer></script>
+</head>
+
+<body class="profile-page">
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                الكبير <span>أوي</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#home">الرئيسية</a></li>
+                <li><a href="index.html#about">الحكاية</a></li>
+                <li><a href="index.html#characters">الشخصيات</a></li>
+                <li><a href="index.html#episodes">الحلقات</a></li>
+                <li><a href="index.html#merch">الدكان</a></li>
+            </ul>
+
+            <a href="index.html#characters" class="nav-cta">
+                العودة للمزاريطة ↖
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="فتح القائمة"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="profile-hero">
+
+            <div class="container">
+
+                <div class="breadcrumb">
+                    <a href="index.html">الرئيسية</a>
+                    <span>/</span>
+                    <a href="index.html#characters">الشخصيات</a>
+                    <span>/</span>
+                    <span id="breadcrumbName"></span>
+                </div>
+
+                <div class="profile-layout">
+
+                    <div class="profile-content">
+
+                        <span class="profile-badge"
+                              id="profileNumber"></span>
+
+                        <h1 id="characterName"></h1>
+
+                        <h2 id="characterRole"></h2>
+
+                        <div class="actor-label">
+                            <span>أداء الفنان</span>
+                            <strong id="characterActor"></strong>
+                        </div>
+
+                        <p id="characterBio"></p>
+
+                        <div class="profile-actions">
+
+                            <a href="#traits" class="btn btn-dark">
+                                اعرف عنه أكتر ↓
+                            </a>
+
+                            <button class="btn btn-outline"
+                                    id="favoriteCharacter"
+                                    aria-pressed="false">
+                                ♡ شخصيتي المفضلة
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="profile-visual">
+
+                        <div class="portrait-frame">
+
+                            <span class="portrait-decoration">✦</span>
+
+                            <img id="characterImage"
+                                 alt="">
+
+                            <span class="portrait-star">✦</span>
+
+                        </div>
+
+                        <span class="portrait-label"
+                              id="portraitLabel"></span>
+
+                        <span class="profile-stamp">
+                            من أهل<br>المزاريطة
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="profile-navigation">
+
+                    <button id="previousCharacter"
+                            class="profile-nav-button">
+                        → الشخصية السابقة
+                    </button>
+
+                    <span id="characterCounter"></span>
+
+                    <button id="nextCharacter"
+                            class="profile-nav-button">
+                        الشخصية التالية ←
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track" id="profileTicker"></div>
+        </div>
+
+        <section class="traits-section section-padding"
+                 id="traits">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">٠١ — الشخصية</span>
+                        <h2>إيه اللي <span>بيميزه؟</span></h2>
+                    </div>
+
+                    <p>
+                        كل شخصية في المزاريطة ليها طبعها
+                        وحكايتها الخاصة.
+                    </p>
+
+                </div>
+
+                <div class="traits-grid"
+                     id="traitsGrid"></div>
+
+            </div>
+
+        </section>
+
+        <section class="profile-facts section-padding">
+
+            <div class="container facts-layout">
+
+                <div>
+                    <span class="eyebrow">٠٢ — بطاقة التعارف</span>
+
+                    <h2>
+                        من هو
+                        <span id="factsCharacterName"></span>؟
+                    </h2>
+
+                    <p class="facts-description"
+                       id="factsDescription"></p>
+                </div>
+
+                <div class="facts-card">
+
+                    <div class="fact-row">
+                        <span>الاسم</span>
+                        <strong id="factName"></strong>
+                    </div>
+
+                    <div class="fact-row">
+                        <span>الممثل</span>
+                        <strong id="factActor"></strong>
+                    </div>
+
+                    <div class="fact-row">
+                        <span>الدور</span>
+                        <strong id="factRole"></strong>
+                    </div>
+
+                    <div class="fact-row">
+                        <span>المسلسل</span>
+                        <strong>الكبير أوي</strong>
+                    </div>
+
+                    <div class="fact-row">
+                        <span>العالم</span>
+                        <strong>المزاريطة</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="other-characters section-padding">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">٠٣ — باقي الحكاية</span>
+                        <h2>باقي أهل <span>المزاريطة</span></h2>
+                    </div>
+
+                    <button class="btn btn-light"
+                            id="randomCharacterButton">
+                        اختارلي شخصية عشوائية ↖
+                    </button>
+
+                </div>
+
+                <div class="character-grid"
+                     id="relatedCharacters"></div>
+
+                <div class="all-characters-link">
+                    <a href="index.html#characters"
+                       class="btn btn-light">
+                        شوف كل الشخصيات ↖
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container footer-layout">
+
+            <div>
+                <a href="index.html" class="logo">
+                    الكبير <span>أوي</span>
+                </a>
+                <p>من المزاريطة، بكل حب.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html#about">الحكاية</a>
+                <a href="index.html#characters">الشخصيات</a>
+                <a href="index.html#episodes">الحلقات</a>
+                <a href="index.html#merch">الدكان</a>
+            </div>
+
+            <a href="#" class="back-to-top"
+               aria-label="العودة للأعلى">↑</a>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <p>مشروع تعليمي غير رسمي مستوحى من مسلسل الكبير أوي.</p>
+            <p>٢٠٢٦</p>
+        </div>
+
+    </footer>
+
+    <div class="toast" id="toast" role="status"></div>
+
+</body>
+</html>

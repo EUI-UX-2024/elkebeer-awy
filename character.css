@@ -1,0 +1,538 @@
+
+.profile-page {
+    --character-accent: #E4B964;
+}
+
+.profile-hero {
+    padding-top: 140px;
+    padding-bottom: 60px;
+    background-color: var(--cream);
+    background-image: radial-gradient(
+        #29231d0a 1px,
+        transparent 1px
+    );
+    background-size: 18px 18px;
+    overflow: hidden;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 13px;
+    margin-bottom: 45px;
+    color: var(--teal);
+    font-weight: 700;
+}
+
+.breadcrumb a:hover {
+    color: var(--terracotta);
+}
+
+.breadcrumb span:last-child {
+    color: var(--terracotta);
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.profile-content {
+    animation: slideUp 0.7s ease both;
+}
+
+.profile-badge {
+    display: inline-block;
+    background: var(--mustard);
+    color: var(--dark);
+    border: 2px solid var(--dark);
+    box-shadow: 3px 3px 0 var(--dark);
+    padding: 8px 20px;
+    font-size: 14px;
+    font-weight: 800;
+    transform: rotate(-3deg);
+    border-radius: 6px;
+}
+
+.profile-content h1 {
+    font-size: clamp(65px, 9vw, 135px);
+    color: var(--teal);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-top: 25px;
+    text-shadow: 3px 3px 0 var(--character-accent);
+}
+
+.profile-content h2 {
+    font-size: clamp(23px, 3vw, 38px);
+    color: var(--terracotta);
+    margin-top: 10px;
+}
+
+.actor-label {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    padding: 10px 18px;
+    background: var(--paper);
+    border-right: 4px solid var(--terracotta);
+    margin-top: 25px;
+    font-size: 15px;
+}
+
+.actor-label strong {
+    color: var(--teal);
+}
+
+.profile-content > p {
+    max-width: 520px;
+    margin-top: 25px;
+    font-size: 17px;
+    line-height: 2;
+}
+
+.profile-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.profile-actions .btn-dark {
+    background: var(--teal);
+    border: 2px solid var(--dark);
+    box-shadow: 4px 4px 0 var(--dark);
+}
+
+.profile-actions .btn-outline {
+    border: 2px solid var(--dark);
+}
+
+.profile-actions .btn-outline.saved {
+    background: var(--terracotta);
+    color: var(--cream);
+    border-color: var(--terracotta);
+}
+
+.profile-visual {
+    position: relative;
+    padding: 15px 25px 30px;
+    animation: slideUp 0.8s 0.15s ease both;
+}
+
+.portrait-frame {
+    position: relative;
+    aspect-ratio: 4 / 4.5;
+    background-color: var(--character-accent);
+    background-image: repeating-conic-gradient(
+        from 0deg at 50% 85%,
+        #ffffff20 0deg 15deg,
+        transparent 15deg 30deg
+    );
+    border: 4px solid var(--dark);
+    border-radius: 240px 240px 20px 20px;
+    box-shadow: 10px 10px 0 var(--dark);
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.portrait-frame img {
+    width: 95%;
+    height: 95%;
+    object-fit: contain;
+    object-position: center bottom;
+    position: relative;
+    z-index: 2;
+    filter:
+        drop-shadow(3px 0 0 var(--cream))
+        drop-shadow(-3px 0 0 var(--cream))
+        drop-shadow(0 -3px 0 var(--cream));
+    transition: transform 0.5s ease;
+}
+
+.portrait-frame:hover img {
+    transform: scale(1.04);
+}
+
+.portrait-decoration,
+.portrait-star {
+    position: absolute;
+    color: var(--cream);
+    font-size: 75px;
+    z-index: 1;
+    animation: sparkle 4s infinite ease-in-out;
+}
+
+.portrait-decoration {
+    top: 25%;
+    right: 8%;
+}
+
+.portrait-star {
+    bottom: 20%;
+    left: 8%;
+    font-size: 45px;
+    animation-delay: 1s;
+}
+
+.portrait-label {
+    position: absolute;
+    bottom: 10px;
+    right: 50%;
+    transform: translateX(50%) rotate(-3deg);
+    background: var(--mustard);
+    color: var(--dark);
+    border: 2px solid var(--dark);
+    box-shadow: 4px 4px 0 var(--dark);
+    padding: 10px 28px;
+    font-family: var(--heading);
+    font-size: 20px;
+    font-weight: 800;
+    white-space: nowrap;
+    z-index: 4;
+}
+
+.profile-stamp {
+    position: absolute;
+    top: 5%;
+    left: 0;
+    width: 110px;
+    height: 110px;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    background: var(--terracotta);
+    color: var(--cream);
+    border: 3px dashed var(--cream);
+    outline: 4px solid var(--terracotta);
+    border-radius: 50%;
+    font-family: var(--heading);
+    font-weight: 800;
+    font-size: 17px;
+    line-height: 1.4;
+    z-index: 5;
+    animation: stampFloat 4s infinite ease-in-out;
+}
+
+.profile-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-top: 2px dashed #29231d35;
+    margin-top: 60px;
+    padding-top: 25px;
+}
+
+.profile-nav-button {
+    background: transparent;
+    color: var(--teal);
+    font-weight: 800;
+    font-size: 14px;
+    padding: 12px 18px;
+    border: 1px solid var(--teal);
+    border-radius: 40px;
+    transition: var(--transition);
+}
+
+.profile-nav-button:hover {
+    background: var(--teal);
+    color: var(--cream);
+}
+
+#characterCounter {
+    font-family: var(--heading);
+    color: var(--terracotta);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.traits-section {
+    background: var(--teal);
+    color: var(--cream);
+}
+
+.traits-section .eyebrow,
+.traits-section h2 span {
+    color: var(--mustard);
+}
+
+.traits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.trait-card {
+    position: relative;
+    background: var(--character-accent);
+    color: var(--dark);
+    border: 3px solid var(--dark);
+    border-radius: 12px;
+    box-shadow: 6px 6px 0 var(--deep-teal);
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 30px;
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.trait-card:hover {
+    transform: translateY(-8px) rotate(-2deg);
+}
+
+.trait-number {
+    position: absolute;
+    top: 8px;
+    left: 15px;
+    font-family: var(--heading);
+    font-size: 50px;
+    opacity: 0.15;
+    font-weight: 800;
+}
+
+.trait-symbol {
+    font-size: 40px;
+    color: var(--terracotta);
+}
+
+.trait-card h3 {
+    font-size: clamp(24px, 3vw, 35px);
+    text-align: center;
+}
+
+.profile-facts {
+    background: var(--cream);
+}
+
+.facts-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.facts-layout h2 {
+    color: var(--teal);
+}
+
+.facts-description {
+    margin-top: 25px;
+    line-height: 2;
+    font-size: 16px;
+}
+
+.facts-card {
+    background: var(--white);
+    padding: 30px;
+    border: 2px solid var(--dark);
+    border-top: 10px solid var(--character-accent);
+    box-shadow: 7px 7px 0 var(--dark);
+    border-radius: 12px;
+}
+
+.fact-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px 0;
+    border-bottom: 1px dashed #29231d35;
+}
+
+.fact-row:last-child {
+    border-bottom: none;
+}
+
+.fact-row span {
+    font-size: 14px;
+    color: #655b50;
+}
+
+.fact-row strong {
+    font-size: 16px;
+    color: var(--teal);
+    text-align: left;
+}
+
+.other-characters {
+    background: var(--teal);
+    color: var(--cream);
+}
+
+.other-characters h2 span,
+.other-characters .eyebrow {
+    color: var(--mustard);
+}
+
+.other-characters .character-grid {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.other-characters .btn-light {
+    background: var(--mustard);
+    border: 2px solid var(--dark);
+    box-shadow: 4px 4px 0 var(--dark);
+}
+
+.all-characters-link {
+    display: flex;
+    justify-content: center;
+    margin-top: 45px;
+}
+
+@keyframes sparkle {
+    0%, 100% {
+        transform: scale(1) rotate(0);
+        opacity: 0.9;
+    }
+
+    50% {
+        transform: scale(0.8) rotate(20deg);
+        opacity: 0.5;
+    }
+}
+
+@media (max-width: 1200px) {
+    .profile-layout {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 992px) {
+    .profile-layout {
+        gap: 25px;
+    }
+
+    .profile-content h1 {
+        font-size: clamp(50px, 8vw, 95px);
+    }
+
+    .profile-visual {
+        padding-inline: 10px;
+    }
+
+    .other-characters .character-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .facts-layout {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 768px) {
+    .profile-hero {
+        padding-top: 110px;
+    }
+
+    .profile-layout,
+    .facts-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .breadcrumb {
+        margin-bottom: 25px;
+    }
+
+    .profile-content {
+        text-align: center;
+    }
+
+    .profile-content > p {
+        margin-inline: auto;
+    }
+
+    .profile-actions {
+        justify-content: center;
+    }
+
+    .profile-visual {
+        max-width: 480px;
+        width: 100%;
+        margin: 20px auto 0;
+    }
+
+    .traits-grid {
+        gap: 15px;
+    }
+
+    .trait-card {
+        min-height: 160px;
+        padding: 20px 10px;
+    }
+
+    .trait-card h3 {
+        font-size: 23px;
+    }
+
+    .profile-stamp {
+        width: 85px;
+        height: 85px;
+        font-size: 14px;
+    }
+
+    .profile-navigation {
+        margin-top: 35px;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-content h1 {
+        font-size: clamp(50px, 14vw, 75px);
+    }
+
+    .profile-content h2 {
+        font-size: 23px;
+    }
+
+    .profile-content > p {
+        font-size: 15px;
+    }
+
+    .profile-actions .btn {
+        padding: 12px 16px;
+        font-size: 12px;
+    }
+
+    .profile-nav-button {
+        font-size: 11px;
+        padding: 10px;
+    }
+
+    #characterCounter {
+        font-size: 15px;
+    }
+
+    .traits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trait-card {
+        min-height: 130px;
+    }
+
+    .portrait-label {
+        font-size: 16px;
+        padding: 8px 18px;
+    }
+
+    .facts-card {
+        padding: 18px;
+    }
+
+    .fact-row strong {
+        font-size: 13px;
+    }
+}
