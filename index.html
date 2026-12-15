@@ -448,5 +448,52 @@
 
     <div class="toast" id="toast" role="status"></div>
 
+
+<div class="music-player" id="musicPlayer">
+
+    <audio id="introMusic" preload="none" loop>
+        <source src="assets/audio/intro.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-toggle"
+            id="musicToggle"
+            aria-label="تشغيل تتر الكبير أوي"
+            aria-pressed="false">
+
+        <svg class="play-icon" viewBox="0 0 24 24"
+             aria-hidden="true">
+            <path d="M8 5L20 12L8 19Z" fill="currentColor"/>
+        </svg>
+
+        <svg class="pause-icon" viewBox="0 0 24 24"
+             aria-hidden="true">
+            <rect x="6" y="5" width="4" height="14"
+                  rx="1" fill="currentColor"/>
+            <rect x="14" y="5" width="4" height="14"
+                  rx="1" fill="currentColor"/>
+        </svg>
+
+    </button>
+
+    <div class="music-info">
+        <strong>تتر الكبير أوي</strong>
+        <span id="musicStatus" aria-live="polite">
+            شغّل التتر
+        </span>
+    </div>
+
+    <div class="music-waves" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</div>
+
+<script src="music.js"></script>
+
+
 </body>
 </html>
